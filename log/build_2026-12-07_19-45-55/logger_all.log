@@ -1,0 +1,133 @@
+[0.341s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.342s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7d5723a17c80>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7d5723b6b110>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7d5723b6b110>>)
+[0.508s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.508s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.508s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.508s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.508s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.509s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.509s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/adfa-viona/Downloads/asv_sim_ws_fixed'
+[0.509s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.509s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.509s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.510s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.510s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.510s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.510s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.510s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.510s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.585s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.585s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.585s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.585s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.585s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.587s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws) by extensions ['ignore', 'ignore_ament_install']
+[0.587s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws) by extension 'ignore'
+[0.587s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws) by extension 'ignore_ament_install'
+[0.587s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws) by extensions ['colcon_pkg']
+[0.588s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws) by extension 'colcon_pkg'
+[0.588s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws) by extensions ['colcon_meta']
+[0.588s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws) by extension 'colcon_meta'
+[0.588s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws) by extensions ['ros']
+[0.588s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws) by extension 'ros'
+[0.588s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws) by extensions ['cmake', 'python']
+[0.588s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws) by extension 'cmake'
+[0.588s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws) by extension 'python'
+[0.588s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws) by extensions ['python_setup_py']
+[0.588s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws) by extension 'python_setup_py'
+[0.589s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws/src) by extensions ['ignore', 'ignore_ament_install']
+[0.589s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws/src) by extension 'ignore'
+[0.589s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws/src) by extension 'ignore_ament_install'
+[0.590s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws/src) by extensions ['colcon_pkg']
+[0.590s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws/src) by extension 'colcon_pkg'
+[0.590s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws/src) by extensions ['colcon_meta']
+[0.590s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws/src) by extension 'colcon_meta'
+[0.590s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws/src) by extensions ['ros']
+[0.590s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws/src) by extension 'ros'
+[0.590s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws/src) by extensions ['cmake', 'python']
+[0.590s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws/src) by extension 'cmake'
+[0.590s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws/src) by extension 'python'
+[0.590s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws/src) by extensions ['python_setup_py']
+[0.591s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws/src) by extension 'python_setup_py'
+[0.591s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws/src/asv_sim) by extensions ['ignore', 'ignore_ament_install']
+[0.591s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws/src/asv_sim) by extension 'ignore'
+[0.591s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws/src/asv_sim) by extension 'ignore_ament_install'
+[0.591s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws/src/asv_sim) by extensions ['colcon_pkg']
+[0.591s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws/src/asv_sim) by extension 'colcon_pkg'
+[0.592s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws/src/asv_sim) by extensions ['colcon_meta']
+[0.592s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws/src/asv_sim) by extension 'colcon_meta'
+[0.592s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws/src/asv_sim) by extensions ['ros']
+[0.592s] Level 1:colcon.colcon_core.package_identification:_identify(asv_ws/src/asv_sim) by extension 'ros'
+[0.602s] DEBUG:colcon.colcon_core.package_identification:Package 'asv_ws/src/asv_sim' with type 'ros.ament_python' and name 'asv_sim'
+[0.602s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.602s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.602s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.604s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.604s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.604s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.604s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.604s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.662s] Level 5:colcon.colcon_core.verb:set package 'asv_sim' build argument 'cmake_args' from command line to 'None'
+[0.662s] Level 5:colcon.colcon_core.verb:set package 'asv_sim' build argument 'cmake_target' from command line to 'None'
+[0.662s] Level 5:colcon.colcon_core.verb:set package 'asv_sim' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.662s] Level 5:colcon.colcon_core.verb:set package 'asv_sim' build argument 'cmake_clean_cache' from command line to 'False'
+[0.662s] Level 5:colcon.colcon_core.verb:set package 'asv_sim' build argument 'cmake_clean_first' from command line to 'False'
+[0.662s] Level 5:colcon.colcon_core.verb:set package 'asv_sim' build argument 'cmake_force_configure' from command line to 'False'
+[0.662s] Level 5:colcon.colcon_core.verb:set package 'asv_sim' build argument 'ament_cmake_args' from command line to 'None'
+[0.662s] Level 5:colcon.colcon_core.verb:set package 'asv_sim' build argument 'catkin_cmake_args' from command line to 'None'
+[0.662s] Level 5:colcon.colcon_core.verb:set package 'asv_sim' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.663s] DEBUG:colcon.colcon_core.verb:Building package 'asv_sim' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/adfa-viona/Downloads/asv_sim_ws_fixed/build/asv_sim', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim', 'merge_install': False, 'path': '/home/adfa-viona/Downloads/asv_sim_ws_fixed/asv_ws/src/asv_sim', 'symlink_install': True, 'test_result_base': None}
+[0.663s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.666s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.666s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/adfa-viona/Downloads/asv_sim_ws_fixed/asv_ws/src/asv_sim' with build type 'ament_python'
+[0.666s] Level 1:colcon.colcon_core.shell:create_environment_hook('asv_sim', 'ament_prefix_path')
+[0.676s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.677s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/share/asv_sim/hook/ament_prefix_path.dsv'
+[0.679s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/share/asv_sim/hook/ament_prefix_path.sh'
+[0.681s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.298s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/adfa-viona/Downloads/asv_sim_ws_fixed/asv_ws/src/asv_sim'
+[1.298s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.371s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: develop, bdist_rpm, easy_install, egg_info, register, rotate, symlink_data, editable_wheel, saveopts, bdist_dumb, init_catalog, test, sdist, clean, install, install_scripts, extract_messages, upload_docs, build_clib, install_headers, install_data, install_lib, build_py, build_scripts, dist_info, build, build_ext, update_catalog, alias, compile_catalog, check, bdist_egg, setopt, upload, install_egg_info, bdist, bdist_wheel
+[4.273s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --always-copy, --no-user-cfg, --uninstall, --optimize, --egg-path, --verbose, --no-deps, --user, --upgrade, --install-dir, --no-find-links, --index-url, --prefix, --find-links, --script-dir, --install-layout, --multi-version, --exclude-scripts, --force-installation-into-system-dir, --local-snapshots-ok, --allow-hosts, --site-dirs, --editable, --help, --record, --always-unzip, --build-directory, --version, --dry-run, --quiet, --zip-ok
+[4.290s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/adfa-viona/Downloads/asv_sim_ws_fixed/build/asv_sim': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/adfa-viona/Downloads/asv_sim_ws_fixed/build/asv_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/adfa-viona/Downloads/asv_sim_ws_fixed/build/asv_sim/build --no-deps symlink_data
+[6.117s] Level 1:colcon.colcon_core.shell:create_environment_hook('asv_sim', 'pythonpath_develop')
+[6.118s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/adfa-viona/Downloads/asv_sim_ws_fixed/build/asv_sim/share/asv_sim/hook/pythonpath_develop.dsv'
+[6.118s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/adfa-viona/Downloads/asv_sim_ws_fixed/build/asv_sim' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/adfa-viona/Downloads/asv_sim_ws_fixed/build/asv_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/adfa-viona/Downloads/asv_sim_ws_fixed/build/asv_sim/build --no-deps symlink_data
+[6.120s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/adfa-viona/Downloads/asv_sim_ws_fixed/build/asv_sim/share/asv_sim/hook/pythonpath_develop.sh'
+[6.132s] Level 1:colcon.colcon_core.environment:checking '/home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim' for CMake module files
+[6.133s] Level 1:colcon.colcon_core.environment:checking '/home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim' for CMake config files
+[6.136s] Level 1:colcon.colcon_core.environment:checking '/home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/lib'
+[6.136s] Level 1:colcon.colcon_core.environment:checking '/home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/bin'
+[6.136s] Level 1:colcon.colcon_core.environment:checking '/home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/lib/pkgconfig/asv_sim.pc'
+[6.137s] Level 1:colcon.colcon_core.environment:checking '/home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/lib/python3.12/site-packages'
+[6.137s] Level 1:colcon.colcon_core.shell:create_environment_hook('asv_sim', 'pythonpath')
+[6.137s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/share/asv_sim/hook/pythonpath.dsv'
+[6.138s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/share/asv_sim/hook/pythonpath.sh'
+[6.140s] Level 1:colcon.colcon_core.environment:checking '/home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/bin'
+[6.140s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(asv_sim)
+[6.140s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/share/asv_sim/package.dsv'
+[6.142s] INFO:colcon.colcon_core.shell:Creating package script '/home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/share/asv_sim/package.sh'
+[6.144s] INFO:colcon.colcon_core.shell:Creating package script '/home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/share/asv_sim/package.bash'
+[6.146s] INFO:colcon.colcon_core.shell:Creating package script '/home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/share/asv_sim/package.zsh'
+[6.149s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/share/colcon-core/packages/asv_sim)
+[6.149s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[6.151s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[6.151s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[6.151s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[6.168s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[6.168s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[6.168s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[6.205s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[6.206s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/adfa-viona/Downloads/asv_sim_ws_fixed/install/local_setup.sh'
+[6.208s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/adfa-viona/Downloads/asv_sim_ws_fixed/install/_local_setup_util_sh.py'
+[6.211s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/adfa-viona/Downloads/asv_sim_ws_fixed/install/setup.sh'
+[6.213s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/adfa-viona/Downloads/asv_sim_ws_fixed/install/local_setup.bash'
+[6.214s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/adfa-viona/Downloads/asv_sim_ws_fixed/install/setup.bash'
+[6.217s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/adfa-viona/Downloads/asv_sim_ws_fixed/install/local_setup.zsh'
+[6.218s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/adfa-viona/Downloads/asv_sim_ws_fixed/install/setup.zsh'

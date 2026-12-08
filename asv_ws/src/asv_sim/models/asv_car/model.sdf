@@ -1,0 +1,191 @@
+<?xml version="1.0"?>
+<!-- Robot ASV berbentuk mobil: rangka + kabin, 2 roda belakang penggerak (diff-drive),
+     2 roda depan berupa caster bola tanpa gesekan. Sensor: kamera, IMU, GPS, magnetometer. -->
+<sdf version="1.8">
+  <model name="asv_car">
+
+    <link name="base_link">
+      <pose>0 0 0.07 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0.03 0 0 0</pose>
+        <mass>5.0</mass>
+        <inertia><ixx>0.0308</ixx><iyy>0.0908</iyy><izz>0.1163</izz><ixy>0</ixy><ixz>0</ixz><iyz>0</iyz></inertia>
+      </inertial>
+
+      <!-- rangka -->
+      <visual name="chassis_visual">
+        <pose>0 0 0.03 0 0 0</pose>
+        <geometry><box><size>0.46 0.26 0.08</size></box></geometry>
+        <material><ambient>0.9 0.45 0.05 1</ambient><diffuse>0.95 0.5 0.08 1</diffuse><specular>0.3 0.3 0.3 1</specular></material>
+      </visual>
+      <collision name="chassis_collision">
+        <pose>0 0 0.03 0 0 0</pose>
+        <geometry><box><size>0.46 0.26 0.08</size></box></geometry>
+      </collision>
+      <!-- kabin -->
+      <visual name="cabin_visual">
+        <pose>-0.03 0 0.105 0 0 0</pose>
+        <geometry><box><size>0.22 0.20 0.07</size></box></geometry>
+        <material><ambient>0.85 0.85 0.9 1</ambient><diffuse>0.9 0.9 0.95 1</diffuse></material>
+      </visual>
+      <!-- tiang + kamera -->
+      <visual name="mast_visual">
+        <pose>0.17 0 0.17 0 0 0</pose>
+        <geometry><cylinder><radius>0.012</radius><length>0.12</length></cylinder></geometry>
+        <material><ambient>0.2 0.2 0.2 1</ambient><diffuse>0.2 0.2 0.2 1</diffuse></material>
+      </visual>
+      <visual name="camera_visual">
+        <pose>0.17 0 0.23 0 0.15 0</pose>
+        <geometry><box><size>0.04 0.06 0.04</size></box></geometry>
+        <material><ambient>0.05 0.05 0.05 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material>
+      </visual>
+      <!-- penanda robot supaya mudah dilihat dari kamera Gazebo yang jauh (visual saja, di belakang kamera robot) -->
+      <visual name="beacon_pole_visual">
+        <pose>-0.12 0 0.80 0 0 0</pose>
+        <geometry><cylinder><radius>0.03</radius><length>1.6</length></cylinder></geometry>
+        <material><ambient>1 0 0.8 1</ambient><diffuse>1 0 0.8 1</diffuse><emissive>1 0 0.8 1</emissive></material>
+      </visual>
+      <visual name="beacon_visual">
+        <pose>-0.12 0 1.65 0 0 0</pose>
+        <geometry><sphere><radius>0.20</radius></sphere></geometry>
+        <material><ambient>1 0 0.8 1</ambient><diffuse>1 0 0.8 1</diffuse><emissive>1 0 0.8 1</emissive></material>
+      </visual>
+      <!-- roda depan (dekoratif) + caster bola frictionless -->
+      <visual name="front_left_wheel_visual">
+        <pose>0.15 0.17 0 1.5708 0 0</pose>
+        <geometry><cylinder><radius>0.07</radius><length>0.04</length></cylinder></geometry>
+        <material><ambient>0.05 0.05 0.05 1</ambient><diffuse>0.08 0.08 0.08 1</diffuse></material>
+      </visual>
+      <visual name="front_right_wheel_visual">
+        <pose>0.15 -0.17 0 1.5708 0 0</pose>
+        <geometry><cylinder><radius>0.07</radius><length>0.04</length></cylinder></geometry>
+        <material><ambient>0.05 0.05 0.05 1</ambient><diffuse>0.08 0.08 0.08 1</diffuse></material>
+      </visual>
+      <collision name="front_left_caster">
+        <pose>0.15 0.17 0 0 0 0</pose>
+        <geometry><sphere><radius>0.07</radius></sphere></geometry>
+        <surface><friction><ode><mu>0.01</mu><mu2>0.01</mu2></ode></friction></surface>
+      </collision>
+      <collision name="front_right_caster">
+        <pose>0.15 -0.17 0 0 0 0</pose>
+        <geometry><sphere><radius>0.07</radius></sphere></geometry>
+        <surface><friction><ode><mu>0.01</mu><mu2>0.01</mu2></ode></friction></surface>
+      </collision>
+
+      <!-- ===== SENSOR ===== -->
+      <sensor name="front_camera" type="camera">
+        <pose>0.17 0 0.23 0 0.15 0</pose>
+        <always_on>1</always_on>
+        <update_rate>20</update_rate>
+        <visualize>false</visualize>
+        <topic>camera/image_raw</topic>
+        <gz_frame_id>camera_link</gz_frame_id>
+        <camera>
+          <horizontal_fov>1.4</horizontal_fov>
+          <image><width>640</width><height>480</height><format>R8G8B8</format></image>
+          <clip><near>0.1</near><far>60</far></clip>
+        </camera>
+      </sensor>
+
+      <sensor name="imu" type="imu">
+        <pose>0 0 0.03 0 0 0</pose>
+        <always_on>1</always_on>
+        <update_rate>100</update_rate>
+        <topic>imu</topic>
+        <gz_frame_id>imu_link</gz_frame_id>
+        <imu>
+          <angular_velocity>
+            <x><noise type="gaussian"><mean>0</mean><stddev>0.0005</stddev></noise></x>
+            <y><noise type="gaussian"><mean>0</mean><stddev>0.0005</stddev></noise></y>
+            <z><noise type="gaussian"><mean>0</mean><stddev>0.0005</stddev></noise></z>
+          </angular_velocity>
+          <linear_acceleration>
+            <x><noise type="gaussian"><mean>0</mean><stddev>0.01</stddev></noise></x>
+            <y><noise type="gaussian"><mean>0</mean><stddev>0.01</stddev></noise></y>
+            <z><noise type="gaussian"><mean>0</mean><stddev>0.01</stddev></noise></z>
+          </linear_acceleration>
+        </imu>
+      </sensor>
+
+
+      <sensor name="gps" type="navsat">
+        <pose>-0.05 0 0.12 0 0 0</pose>
+        <always_on>1</always_on>
+        <update_rate>5</update_rate>
+        <topic>gps/fix</topic>
+        <gz_frame_id>base_link</gz_frame_id>
+      </sensor>
+
+      <sensor name="magnetometer" type="magnetometer">
+        <pose>0 0 0.03 0 0 0</pose>
+        <always_on>1</always_on>
+        <update_rate>50</update_rate>
+        <topic>mag</topic>
+        <gz_frame_id>imu_link</gz_frame_id>
+      </sensor>
+    </link>
+
+    <!-- ===== RODA BELAKANG (penggerak) ===== -->
+    <link name="rear_left_wheel">
+      <pose>-0.15 0.17 0.07 0 0 0</pose>
+      <inertial><mass>0.3</mass><inertia><ixx>0.000407</ixx><iyy>0.000735</iyy><izz>0.000407</izz><ixy>0</ixy><ixz>0</ixz><iyz>0</iyz></inertia></inertial>
+      <visual name="v"><pose>0 0 0 1.5708 0 0</pose>
+        <geometry><cylinder><radius>0.07</radius><length>0.04</length></cylinder></geometry>
+        <material><ambient>0.05 0.05 0.05 1</ambient><diffuse>0.08 0.08 0.08 1</diffuse></material></visual>
+      <collision name="c"><pose>0 0 0 1.5708 0 0</pose>
+        <geometry><cylinder><radius>0.07</radius><length>0.04</length></cylinder></geometry>
+        <surface><friction><ode><mu>1.0</mu><mu2>1.0</mu2></ode></friction></surface></collision>
+    </link>
+    <link name="rear_right_wheel">
+      <pose>-0.15 -0.17 0.07 0 0 0</pose>
+      <inertial><mass>0.3</mass><inertia><ixx>0.000407</ixx><iyy>0.000735</iyy><izz>0.000407</izz><ixy>0</ixy><ixz>0</ixz><iyz>0</iyz></inertia></inertial>
+      <visual name="v"><pose>0 0 0 1.5708 0 0</pose>
+        <geometry><cylinder><radius>0.07</radius><length>0.04</length></cylinder></geometry>
+        <material><ambient>0.05 0.05 0.05 1</ambient><diffuse>0.08 0.08 0.08 1</diffuse></material></visual>
+      <collision name="c"><pose>0 0 0 1.5708 0 0</pose>
+        <geometry><cylinder><radius>0.07</radius><length>0.04</length></cylinder></geometry>
+        <surface><friction><ode><mu>1.0</mu><mu2>1.0</mu2></ode></friction></surface></collision>
+    </link>
+
+    <joint name="rear_left_wheel_joint" type="revolute">
+      <parent>base_link</parent><child>rear_left_wheel</child>
+      <axis><xyz>0 1 0</xyz><limit><lower>-1e16</lower><upper>1e16</upper></limit></axis>
+    </joint>
+    <joint name="rear_right_wheel_joint" type="revolute">
+      <parent>base_link</parent><child>rear_right_wheel</child>
+      <axis><xyz>0 1 0</xyz><limit><lower>-1e16</lower><upper>1e16</upper></limit></axis>
+    </joint>
+
+    <!-- ===== PLUGIN ===== -->
+    <plugin filename="gz-sim-diff-drive-system" name="gz::sim::systems::DiffDrive">
+      <left_joint>rear_left_wheel_joint</left_joint>
+      <right_joint>rear_right_wheel_joint</right_joint>
+      <wheel_separation>0.34</wheel_separation>
+      <wheel_radius>0.07</wheel_radius>
+      <topic>cmd_vel</topic>
+      <odom_topic>odom_wheel</odom_topic>
+      <tf_topic>tf_wheel</tf_topic>
+      <frame_id>odom</frame_id>
+      <child_frame_id>base_link</child_frame_id>
+      <odom_publish_frequency>30</odom_publish_frequency>
+      <max_linear_velocity>1.5</max_linear_velocity>
+      <min_linear_velocity>-1.5</min_linear_velocity>
+      <max_angular_velocity>3.0</max_angular_velocity>
+      <min_angular_velocity>-3.0</min_angular_velocity>
+      <max_linear_acceleration>2.0</max_linear_acceleration>
+      <min_linear_acceleration>-2.0</min_linear_acceleration>
+      <max_angular_acceleration>6.0</max_angular_acceleration>
+      <min_angular_acceleration>-6.0</min_angular_acceleration>
+    </plugin>
+
+    <!-- pose ground-truth (dipakai sebagai "lokalisasi" di simulasi) -->
+    <plugin filename="gz-sim-odometry-publisher-system" name="gz::sim::systems::OdometryPublisher">
+      <odom_frame>map</odom_frame>
+      <robot_base_frame>base_link</robot_base_frame>
+      <odom_topic>odom_gt</odom_topic>
+      <tf_topic>tf_gt</tf_topic>
+      <odom_publish_frequency>30</odom_publish_frequency>
+      <dimensions>2</dimensions>
+    </plugin>
+  </model>
+</sdf>

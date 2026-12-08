@@ -1,0 +1,5 @@
+[console_scripts]
+field_viz = asv_sim.field_viz:main
+navigator = asv_sim.navigator:main
+odom_tf = asv_sim.odom_tf:main
+vision_node = asv_sim.vision_node:main

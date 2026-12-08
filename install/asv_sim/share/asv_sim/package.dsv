@@ -1,0 +1,6 @@
+source;share/asv_sim/hook/pythonpath.dsv
+source;share/asv_sim/hook/pythonpath.sh
+source;share/asv_sim/hook/ament_prefix_path.dsv
+source;share/asv_sim/hook/ament_prefix_path.sh
+source;../../build/asv_sim/share/asv_sim/hook/pythonpath_develop.dsv
+source;../../build/asv_sim/share/asv_sim/hook/pythonpath_develop.sh

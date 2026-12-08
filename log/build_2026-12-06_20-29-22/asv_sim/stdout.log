@@ -1,0 +1,18 @@
+running develop
+running egg_info
+writing asv_sim.egg-info/PKG-INFO
+writing dependency_links to asv_sim.egg-info/dependency_links.txt
+writing entry points to asv_sim.egg-info/entry_points.txt
+writing requirements to asv_sim.egg-info/requires.txt
+writing top-level names to asv_sim.egg-info/top_level.txt
+reading manifest file 'asv_sim.egg-info/SOURCES.txt'
+writing manifest file 'asv_sim.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/lib/python3.12/site-packages/asv-sim.egg-link (link to .)
+Installing field_viz script to /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/lib/asv_sim
+Installing navigator script to /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/lib/asv_sim
+Installing odom_tf script to /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/lib/asv_sim
+Installing vision_node script to /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/lib/asv_sim
+
+Installed /home/adfa-viona/Downloads/asv_sim_ws_fixed/build/asv_sim
+running symlink_data

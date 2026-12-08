@@ -1,0 +1,20 @@
+[3.495s] Invoking command in '/home/adfa-viona/Downloads/asv_sim_ws_fixed/build/asv_sim': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/adfa-viona/Downloads/asv_sim_ws_fixed/build/asv_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/adfa-viona/Downloads/asv_sim_ws_fixed/build/asv_sim/build --no-deps symlink_data
+[4.416s] running develop
+[5.037s] running egg_info
+[5.094s] writing asv_sim.egg-info/PKG-INFO
+[5.095s] writing dependency_links to asv_sim.egg-info/dependency_links.txt
+[5.095s] writing entry points to asv_sim.egg-info/entry_points.txt
+[5.096s] writing requirements to asv_sim.egg-info/requires.txt
+[5.096s] writing top-level names to asv_sim.egg-info/top_level.txt
+[5.213s] reading manifest file 'asv_sim.egg-info/SOURCES.txt'
+[5.216s] writing manifest file 'asv_sim.egg-info/SOURCES.txt'
+[5.278s] running build_ext
+[5.278s] Creating /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/lib/python3.12/site-packages/asv-sim.egg-link (link to .)
+[5.279s] Installing field_viz script to /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/lib/asv_sim
+[5.280s] Installing navigator script to /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/lib/asv_sim
+[5.280s] Installing odom_tf script to /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/lib/asv_sim
+[5.280s] Installing vision_node script to /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/lib/asv_sim
+[5.281s] 
+[5.281s] Installed /home/adfa-viona/Downloads/asv_sim_ws_fixed/build/asv_sim
+[5.281s] running symlink_data
+[5.365s] Invoked command in '/home/adfa-viona/Downloads/asv_sim_ws_fixed/build/asv_sim' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/adfa-viona/Downloads/asv_sim_ws_fixed/build/asv_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/adfa-viona/Downloads/asv_sim_ws_fixed/build/asv_sim/build --no-deps symlink_data

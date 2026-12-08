@@ -1,0 +1,40 @@
+[3.854s] Invoking command in '/home/adfa-viona/Downloads/asv_sim_ws_fixed/build/asv_sim': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/adfa-viona/Downloads/asv_sim_ws_fixed/build/asv_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/adfa-viona/Downloads/asv_sim_ws_fixed/build/asv_sim/build --no-deps symlink_data
+[4.712s] running develop
+[5.141s] running egg_info
+[5.141s] creating asv_sim.egg-info
+[5.178s] writing asv_sim.egg-info/PKG-INFO
+[5.178s] writing dependency_links to asv_sim.egg-info/dependency_links.txt
+[5.178s] writing entry points to asv_sim.egg-info/entry_points.txt
+[5.179s] writing requirements to asv_sim.egg-info/requires.txt
+[5.179s] writing top-level names to asv_sim.egg-info/top_level.txt
+[5.179s] writing manifest file 'asv_sim.egg-info/SOURCES.txt'
+[5.253s] reading manifest file 'asv_sim.egg-info/SOURCES.txt'
+[5.254s] writing manifest file 'asv_sim.egg-info/SOURCES.txt'
+[5.291s] running build_ext
+[5.291s] Creating /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/lib/python3.12/site-packages/asv-sim.egg-link (link to .)
+[5.293s] Installing field_viz script to /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/lib/asv_sim
+[5.293s] Installing navigator script to /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/lib/asv_sim
+[5.293s] Installing odom_tf script to /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/lib/asv_sim
+[5.293s] Installing vision_node script to /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/lib/asv_sim
+[5.294s] 
+[5.294s] Installed /home/adfa-viona/Downloads/asv_sim_ws_fixed/build/asv_sim
+[5.294s] running symlink_data
+[5.294s] creating /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/share/ament_index
+[5.294s] creating /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/share/ament_index/resource_index
+[5.294s] creating /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/share/ament_index/resource_index/packages
+[5.295s] symbolically linking /home/adfa-viona/Downloads/asv_sim_ws_fixed/build/asv_sim/resource/asv_sim -> /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/share/ament_index/resource_index/packages
+[5.295s] symbolically linking /home/adfa-viona/Downloads/asv_sim_ws_fixed/build/asv_sim/package.xml -> /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/share/asv_sim
+[5.295s] creating /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/share/asv_sim/launch
+[5.295s] symbolically linking /home/adfa-viona/Downloads/asv_sim_ws_fixed/build/asv_sim/launch/sim.launch.py -> /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/share/asv_sim/launch
+[5.295s] creating /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/share/asv_sim/config
+[5.295s] symbolically linking /home/adfa-viona/Downloads/asv_sim_ws_fixed/build/asv_sim/config/bridge.yaml -> /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/share/asv_sim/config
+[5.295s] creating /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/share/asv_sim/rviz
+[5.296s] symbolically linking /home/adfa-viona/Downloads/asv_sim_ws_fixed/build/asv_sim/rviz/asv.rviz -> /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/share/asv_sim/rviz
+[5.296s] creating /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/share/asv_sim/urdf
+[5.296s] symbolically linking /home/adfa-viona/Downloads/asv_sim_ws_fixed/build/asv_sim/urdf/asv_car.urdf -> /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/share/asv_sim/urdf
+[5.296s] creating /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/share/asv_sim/worlds
+[5.296s] symbolically linking /home/adfa-viona/Downloads/asv_sim_ws_fixed/build/asv_sim/worlds/arc_world.sdf -> /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/share/asv_sim/worlds
+[5.296s] creating /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/share/asv_sim/models
+[5.296s] creating /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/share/asv_sim/models/asv_car
+[5.297s] symbolically linking /home/adfa-viona/Downloads/asv_sim_ws_fixed/build/asv_sim/models/asv_car/model.sdf -> /home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/share/asv_sim/models/asv_car
+[5.358s] Invoked command in '/home/adfa-viona/Downloads/asv_sim_ws_fixed/build/asv_sim' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/adfa-viona/Downloads/asv_sim_ws_fixed/build/asv_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/adfa-viona/Downloads/asv_sim_ws_fixed/install/asv_sim/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/adfa-viona/Downloads/asv_sim_ws_fixed/build/asv_sim/build --no-deps symlink_data
